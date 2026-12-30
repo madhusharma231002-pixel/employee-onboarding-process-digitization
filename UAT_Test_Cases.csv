@@ -1,0 +1,11 @@
+Test ID,Scenario,Precondition,Test Steps,Expected Result,Priority,Execution Status
+UAT-01,Create case from accepted offer,Offer accepted and required data present,Confirm offer acceptance,Unique case created,High,Not Run
+UAT-02,Generate task template,Role/location configured,Create case and apply template,Correct tasks and due dates created,High,Not Run
+UAT-03,Upload required document,Employee has secure upload access,Upload document,Document appears in HR review queue,High,Not Run
+UAT-04,Reject incomplete document,Document under review,HR rejects with reason,Employee sees correction request,High,Not Run
+UAT-05,Create IT provisioning task,Employee start date known,Generate IT task,IT owner and due date assigned,High,Not Run
+UAT-06,Confirm Day-1 readiness,IT task completed,IT and manager confirm readiness,Readiness status updated,High,Not Run
+UAT-07,Send overdue reminder,Task past due date,Run reminder process,Owner receives reminder,Medium,Not Run
+UAT-08,Escalate blocked task,Task beyond escalation threshold,Run SLA monitor,Escalation owner notified,High,Not Run
+UAT-09,Filter management dashboard,Multiple onboarding cases,Filter by department/date,KPIs recalculate correctly,Medium,Not Run
+UAT-10,Prevent premature closure,Mandatory task remains open,Attempt to close case,System blocks closure with reason,High,Not Run
